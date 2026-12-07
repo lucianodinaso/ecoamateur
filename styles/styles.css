@@ -2,9 +2,9 @@
    1. RESET BÁSICO Y ESTILOS GENERALES
    ========================================= */
 * {
-  box-sizing: border-box;
   margin: 0;
   padding: 0;
+  box-sizing: border-box;
 }
 
 body {
@@ -17,9 +17,14 @@ body {
 }
 
 /* =========================================
-   2. ENCABEZADO Y NAVEGACIÓN
+   2. ENCABEZADO Y NAVBAR FLEXIBLE
    ========================================= */
 .encabezado-sitio {
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
   background-color: #0F2942;
   border-bottom: 4px solid #0D7A5F;
   color: #FFFFFF;
@@ -31,22 +36,21 @@ body {
   font-size: 1.75rem;
   font-weight: 900;
   letter-spacing: 0.5px;
-  margin-bottom: 12px;
 }
 
 .nav-lista {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 16px;
   list-style: none;
 }
 
-.nav-lista li {
-  display: inline-block;
-  margin-right: 20px;
-}
-
 .nav-link {
+  display: inline-block;
   color: #E2E8F0;
   font-weight: 600;
-  padding: 6px 10px;
+  padding: 8px 12px;
   text-decoration: none;
 }
 
@@ -57,23 +61,45 @@ body {
 }
 
 /* =========================================
-   3. CONTENEDOR PRINCIPAL Y TIPOGRAFÍA
+   3. CONTENEDOR PRINCIPAL Y SECCIONES FLEX
    ========================================= */
 .contenedor-principal {
   margin: 32px auto;
-  max-width: 960px;
+  max-width: 1040px;
   padding: 0 20px;
 }
 
-.section-principal,
-.section-contenido {
+.section-principal {
+  display: flex;
+  align-items: center;
+  flex-wrap: wrap;
+  gap: 24px;
   background-color: #FFFFFF;
   border: 1px solid #CBD5E1;
   border-radius: 8px;
-  margin-bottom: 28px;
+  margin-bottom: 32px;
   padding: 28px;
 }
 
+.bloque-presentacion {
+  flex: 1 1 320px;
+}
+
+.section-contenido {
+  display: flex;
+  align-items: stretch;
+  flex-wrap: wrap;
+  gap: 24px;
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  margin-bottom: 32px;
+  padding: 28px;
+}
+
+/* =========================================
+   4. TIPOGRAFÍA
+   ========================================= */
 .titulo-principal {
   color: #0F2942;
   font-family: 'Merriweather', serif;
@@ -106,18 +132,14 @@ body {
 }
 
 /* =========================================
-   4. ARTÍCULOS, LISTAS E IMÁGENES
+   5. ARTÍCULOS, LISTAS E IMÁGENES
    ========================================= */
 .articulo-general {
-  border-bottom: 1px solid #E2E8F0;
-  margin-bottom: 24px;
-  padding-bottom: 20px;
-}
-
-.articulo-general:last-child {
-  border-bottom: none;
-  margin-bottom: 0;
-  padding-bottom: 0;
+  flex: 1 1 320px;
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 8px;
+  padding: 24px;
 }
 
 .lista-datos {
@@ -129,11 +151,11 @@ body {
 }
 
 .figure-principal {
+  flex: 1 1 320px;
   background-color: #F8FAFC;
   border: 1px solid #E2E8F0;
   border-radius: 6px;
-  margin-top: 20px;
-  padding: 16px;
+  padding: 20px;
   text-align: center;
 }
 
@@ -151,7 +173,7 @@ body {
 }
 
 /* =========================================
-   5. PIE DE PÁGINA (FOOTER)
+   6. PIE DE PÁGINA (FOOTER)
    ========================================= */
 .pie-pagina {
   background-color: #0F2942;
@@ -166,12 +188,11 @@ body {
 }
 
 .lista-redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
   list-style: none;
-}
-
-.lista-redes li {
-  display: inline-block;
-  margin: 0 12px;
 }
 
 .link-red {
