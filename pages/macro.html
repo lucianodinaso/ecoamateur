@@ -4,64 +4,85 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>Macroeconomía | EcoAmateur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/styles.css" />
   </head>
   <body>
-    <header>
-      <p><strong>EcoAmateur</strong></p>
-      <nav>
-        <ul>
-          <li><a href="../index.html">Inicio</a></li>
-          <li><a href="mercados.html">Mercados</a></li>
-          <li><a href="macro.html">Macroeconomía</a></li>
-          <li><a href="proyecciones.html">Proyecciones</a></li>
-          <li><a href="noticias.html">Noticias</a></li>
+    <!-- Encabezado de navegación -->
+    <header class="encabezado-sitio">
+      <p class="nombre-web"><strong>EcoAmateur</strong></p>
+      <nav class="nav-principal">
+        <ul class="nav-lista">
+          <li><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li><a class="nav-link" href="mercados.html">Mercados</a></li>
+          <li><a class="nav-link" href="macro.html">Macroeconomía</a></li>
+          <li><a class="nav-link" href="proyecciones.html">Proyecciones</a></li>
+          <li><a class="nav-link" href="noticias.html">Noticias</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section>
-        <h1>Macroeconomía</h1>
-        <p>
+    <!-- Cuerpo principal de la web -->
+    <main class="contenedor-principal">
+      <section class="section-principal">
+        <h1 class="titulo-principal">Macroeconomía</h1>
+        <p class="parrafo-general">
           Seguimiento de los principales indicadores agregados de la economía
           argentina: actividad, inflación, cuentas públicas y sector externo.
         </p>
       </section>
 
-      <section>
-        <h2>Variables principales</h2>
-        <ul>
+      <section class="section-contenido">
+        <h2 class="titulo-secundario">Variables principales</h2>
+        <ul class="lista-datos">
           <li>Producto Bruto Interno (PBI) y nivel de actividad industrial.</li>
           <li>Índice de Precios al Consumidor (IPC) e inflación núcleo.</li>
           <li>Resultado fiscal primario, financiero y balance cambiario.</li>
         </ul>
 
-        <figure>
+        <figure class="figure-principal">
           <img
+            class="img-principal"
             src="../img/evolucion_pbi.jpg"
             alt="Gráfico de barras de la evolución del PBI en Argentina entre 2003 y 2025 por período presidencial"
           />
-          <figcaption>
+          <figcaption class="figcaption-principal">
             Serie histórica de variación porcentual del PBI argentino (2003–2025).
           </figcaption>
         </figure>
       </section>
     </main>
 
-    <footer>
-      <p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+      <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
           información de este sitio se puede utilizar libremente bajo la
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul>
+      <ul class="lista-redes">
         <li>
-          <a href="https://github.com/lucianodinaso/ecoamateur.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a
+            class="link-red"
+            href="https://github.com/lucianodinaso/ecoamateur"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub</a>
         </li>
         <li>
-          <a href="https://www.linkedin.com/in/lucianodinaso/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a
+            class="link-red"
+            href="https://www.linkedin.com/in/lucianodinaso/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >LinkedIn</a>
         </li>
       </ul>
     </footer>

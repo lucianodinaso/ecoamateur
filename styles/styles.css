@@ -1,0 +1,185 @@
+/* =========================================
+   1. RESET BÁSICO Y ESTILOS GENERALES
+   ========================================= */
+* {
+  box-sizing: border-box;
+  margin: 0;
+  padding: 0;
+}
+
+body {
+  background-color: #F4F6F9;
+  color: #1E293B;
+  font-family: 'Inter', sans-serif;
+  font-size: 16px;
+  font-weight: 400;
+  line-height: 1.6;
+}
+
+/* =========================================
+   2. ENCABEZADO Y NAVEGACIÓN
+   ========================================= */
+.encabezado-sitio {
+  background-color: #0F2942;
+  border-bottom: 4px solid #0D7A5F;
+  color: #FFFFFF;
+  padding: 20px 32px;
+}
+
+.nombre-web {
+  font-family: 'Merriweather', serif;
+  font-size: 1.75rem;
+  font-weight: 900;
+  letter-spacing: 0.5px;
+  margin-bottom: 12px;
+}
+
+.nav-lista {
+  list-style: none;
+}
+
+.nav-lista li {
+  display: inline-block;
+  margin-right: 20px;
+}
+
+.nav-link {
+  color: #E2E8F0;
+  font-weight: 600;
+  padding: 6px 10px;
+  text-decoration: none;
+}
+
+.nav-link:hover {
+  background-color: #0D7A5F;
+  border-radius: 4px;
+  color: #FFFFFF;
+}
+
+/* =========================================
+   3. CONTENEDOR PRINCIPAL Y TIPOGRAFÍA
+   ========================================= */
+.contenedor-principal {
+  margin: 32px auto;
+  max-width: 960px;
+  padding: 0 20px;
+}
+
+.section-principal,
+.section-contenido {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  margin-bottom: 28px;
+  padding: 28px;
+}
+
+.titulo-principal {
+  color: #0F2942;
+  font-family: 'Merriweather', serif;
+  font-size: 2.2rem;
+  font-weight: 900;
+  line-height: 1.25;
+  margin-bottom: 16px;
+}
+
+.titulo-secundario {
+  border-left: 4px solid #0D7A5F;
+  color: #0F2942;
+  font-family: 'Merriweather', serif;
+  font-size: 1.5rem;
+  font-weight: 700;
+  margin-bottom: 14px;
+  padding-left: 12px;
+}
+
+.titulo-terciario {
+  color: #0D7A5F;
+  font-family: 'Inter', sans-serif;
+  font-size: 1.15rem;
+  font-weight: 700;
+  margin: 16px 0 8px 0;
+}
+
+.parrafo-general {
+  margin-bottom: 14px;
+}
+
+/* =========================================
+   4. ARTÍCULOS, LISTAS E IMÁGENES
+   ========================================= */
+.articulo-general {
+  border-bottom: 1px solid #E2E8F0;
+  margin-bottom: 24px;
+  padding-bottom: 20px;
+}
+
+.articulo-general:last-child {
+  border-bottom: none;
+  margin-bottom: 0;
+  padding-bottom: 0;
+}
+
+.lista-datos {
+  margin: 12px 0 16px 24px;
+}
+
+.lista-datos li {
+  margin-bottom: 8px;
+}
+
+.figure-principal {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-radius: 6px;
+  margin-top: 20px;
+  padding: 16px;
+  text-align: center;
+}
+
+.img-principal {
+  display: block;
+  height: auto;
+  margin: 0 auto 12px auto;
+  max-width: 100%;
+}
+
+.figcaption-principal {
+  color: #475569;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+/* =========================================
+   5. PIE DE PÁGINA (FOOTER)
+   ========================================= */
+.pie-pagina {
+  background-color: #0F2942;
+  color: #CBD5E1;
+  margin-top: 48px;
+  padding: 24px 32px;
+  text-align: center;
+}
+
+.pie-pagina-legal {
+  margin-bottom: 12px;
+}
+
+.lista-redes {
+  list-style: none;
+}
+
+.lista-redes li {
+  display: inline-block;
+  margin: 0 12px;
+}
+
+.link-red {
+  color: #5EEAD4;
+  font-weight: 600;
+  text-decoration: none;
+}
+
+.link-red:hover {
+  text-decoration: underline;
+}

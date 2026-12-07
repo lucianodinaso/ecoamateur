@@ -3,65 +3,86 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Noticias | EcoAmateur</title>
+    <title>Mercados | EcoAmateur</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="../styles/styles.css" />
   </head>
   <body>
-    <header>
-      <p><strong>EcoAmateur</strong></p>
-      <nav>
-        <ul>
-          <li><a href="../index.html">Inicio</a></li>
-          <li><a href="mercados.html">Mercados</a></li>
-          <li><a href="macro.html">Macroeconomía</a></li>
-          <li><a href="proyecciones.html">Proyecciones</a></li>
-          <li><a href="noticias.html">Noticias</a></li>
+    <!-- Encabezado de navegación -->
+    <header class="encabezado-sitio">
+      <p class="nombre-web"><strong>EcoAmateur</strong></p>
+      <nav class="nav-principal">
+        <ul class="nav-lista">
+          <li><a class="nav-link" href="../index.html">Inicio</a></li>
+          <li><a class="nav-link" href="mercados.html">Mercados</a></li>
+          <li><a class="nav-link" href="macro.html">Macroeconomía</a></li>
+          <li><a class="nav-link" href="proyecciones.html">Proyecciones</a></li>
+          <li><a class="nav-link" href="noticias.html">Noticias</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-      <section>
-        <h1>Noticias y Actualidad Económica</h1>
-        <p>
-          Síntesis diaria de los hechos más relevantes de la economía local e
-          internacional, contrastados con fuentes oficiales y datos públicos.
+    <!-- Cuerpo principal de la web -->
+    <main class="contenedor-principal">
+      <section class="section-principal">
+        <h1 class="titulo-principal">Mercados Financieros</h1>
+        <p class="parrafo-general">
+          Monitoreo diario de cotizaciones cambiarias, bonos soberanos, acciones
+          locales y tasas de interés con enfoque cuantitativo.
         </p>
       </section>
 
-      <section>
-        <h2>Ejes informativos de la semana</h2>
-        <ul>
-          <li>Política monetaria, licitaciones del Tesoro y evolución de reservas.</li>
-          <li>Informes de organismos internacionales y proyecciones de actividad.</li>
-          <li>Impacto de las regulaciones cambiarias en el comercio exterior.</li>
+      <section class="section-contenido">
+        <h2 class="titulo-secundario">Panel de seguimiento</h2>
+        <ul class="lista-datos">
+          <li>Cotización del dólar oficial, MEP, CCL y brecha cambiaria.</li>
+          <li>Riesgo país (EMBI+) y curva de rendimientos de bonos soberanos.</li>
+          <li>Evolución del índice S&P Merval en pesos y en dólares.</li>
         </ul>
 
-        <figure>
+        <figure class="figure-principal">
           <img
+            class="img-principal"
             src="../img/evolucion_pbi.jpg"
             alt="Gráfico de barras de la evolución del PBI en Argentina entre 2003 y 2025 por período presidencial"
           />
-          <figcaption>
-            Indicador estructural de contexto: evolución porcentual del PBI argentino (2003–2025).
+          <figcaption class="figcaption-principal">
+            Contexto macroeconómico de referencia: variación del PBI argentino (2003–2025).
           </figcaption>
         </figure>
       </section>
     </main>
 
-    <footer>
-      <p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+      <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
           información de este sitio se puede utilizar libremente bajo la
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul>
+      <ul class="lista-redes">
         <li>
-          <a href="https://github.com/lucianodinaso/ecoamateur.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a
+            class="link-red"
+            href="https://github.com/lucianodinaso/ecoamateur"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub</a>
         </li>
         <li>
-          <a href="https://www.linkedin.com/in/lucianodinaso/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a
+            class="link-red"
+            href="https://www.linkedin.com/in/lucianodinaso/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >LinkedIn</a>
         </li>
       </ul>
     </footer>

@@ -4,77 +4,105 @@
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
     <title>EcoAmateur | La economía en bruto</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="styles/styles.css" />
   </head>
   <body>
     <!-- Encabezado de navegación -->
-    <header>
-      <p><strong>EcoAmateur</strong></p>
-      <nav>
-        <ul>
-          <li><a href="index.html">Inicio</a></li>
-          <li><a href="pages/mercados.html">Mercados</a></li>
-          <li><a href="pages/macro.html">Macroeconomía</a></li>
-          <li><a href="pages/proyecciones.html">Proyecciones</a></li>
-          <li><a href="pages/noticias.html">Noticias</a></li>
+    <header class="encabezado-sitio">
+      <p class="nombre-web"><strong>EcoAmateur</strong></p>
+      <nav class="nav-principal">
+        <ul class="nav-lista">
+          <li><a class="nav-link" href="index.html">Inicio</a></li>
+          <li><a class="nav-link" href="pages/mercados.html">Mercados</a></li>
+          <li><a class="nav-link" href="pages/macro.html">Macroeconomía</a></li>
+          <li><a class="nav-link" href="pages/proyecciones.html">Proyecciones</a></li>
+          <li><a class="nav-link" href="pages/noticias.html">Noticias</a></li>
         </ul>
       </nav>
     </header>
 
-    <main>
-        <section>
-            <h1>Bienvenido a la economía con filtro crítico</h1>
-            <p><strong>EcoAmateur</strong> nace de la necesidad de cruzar la frontera entre los titulares mediáticos y los datos reales. Aplicamos modelos de ciencia de datos y rigor estadístico para decodificar el escenario financiero.</p>
-            <figure>
-              <img 
-                src="img/evolucion_pbi.jpg"
-                alt="Gráfico de barras de la evolución del PBI en Argentina entre 2003 y 2025 por período presidencial"
-              />
-              <figcaption>
-                Evolución porcentual del PBI argentino (2003–2025) según presidente.
-              </figcaption>
+    <!-- Cuerpo principal de la web -->
+    <main class="contenedor-principal">
+      <section class="section-principal">
+        <h1 class="titulo-principal">Bienvenido a la economía con filtro crítico</h1>
+        <p class="parrafo-general">
+          <strong>EcoAmateur</strong> nace de la necesidad de cruzar la frontera
+          entre los titulares mediáticos y los datos reales. Aplicamos modelos de
+          ciencia de datos y rigor estadístico para decodificar el escenario
+          financiero.
+        </p>
+        <figure class="figure-principal">
+          <img
+            class="img-principal"
+            src="img/evolucion_pbi.jpg"
+            alt="Gráfico de barras de la evolución del PBI en Argentina entre 2003 y 2025 por período presidencial"
+          />
+          <figcaption class="figcaption-principal">
+            Evolución porcentual del PBI argentino (2003–2025) según presidente.
+          </figcaption>
+        </figure>
+      </section>
 
-            </figure>
-            
-       </section>
+      <section class="section-contenido">
+        <article class="articulo-general">
+          <h2 class="titulo-secundario">El dato del día: Balance del BCRA</h2>
+          <p class="parrafo-general">
+            Las reservas brutas del BCRA superaron los USD 48.000 millones tras
+            sumar USD 369 millones en la semana, la mayor cifra desde julio.
+          </p>
+          <h3 class="titulo-terciario">Lo que no te cuentan...</h3>
+          <ul class="lista-datos">
+            <li>Necesidades totales: USD 24.900 millones previstos en el esquema oficial.</li>
+            <li>Faltante estimado: Restan cubrir entre USD 5.000M y USD 13.300M según distintas evaluaciones privadas.</li>
+            <li>Concentración: Fuerte presión en los meses de enero y julio.</li>
+          </ul>
+        </article>
 
-        <section>
-            <article>
-                <h2>El dato del día: Balance del BCRA</h2>
-                <p>Las reservas brutas del BCRA superaron los USD 48.000 millones tras sumar USD 369 millones en la semana, la mayor cifra desde julio.</p>
-                <h3>Lo que no te cuentan...</h3>
-                  <ul>
-                    <li>Necesidades totales: USD 24.900 millones previstos en el esquema oficial.</li>
-                    <li>Faltante estimado: Restan cubrir entre USD 5.000M y USD 13.300M según distintas evaluaciones privadas.</li>
-                    <li>Concentración: Fuerte presión en los meses de enero y julio.</li>
-                  </ul>
-            </article>
-            <article>
-                <h2>Tendencias de Mercado</h2>
-                <p>El mercado financiero argentino inició octubre con un aumento del riesgo país hasta los 650 puntos (máximo en casi un año), mientras los dólares paralelos operaron mixtos y el dólar oficial bajó según las últimas ruedas reportadas por Ámbito Financiero.</p>
-            </article>
-          </section>
-
+        <article class="articulo-general">
+          <h2 class="titulo-secundario">Tendencias de Mercado</h2>
+          <p class="parrafo-general">
+            El mercado financiero argentino inició octubre con un aumento del
+            riesgo país hasta los 650 puntos (máximo en casi un año), mientras los
+            dólares paralelos operaron mixtos y el dólar oficial bajó según las
+            últimas ruedas reportadas por Ámbito Financiero.
+          </p>
+        </article>
+      </section>
     </main>
 
-<footer>
-      <p>
+    <!-- Pie de página -->
+    <footer class="pie-pagina">
+      <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
           información de este sitio se puede utilizar libremente bajo la
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul>
+      <ul class="lista-redes">
         <li>
-          <a href="https://github.com/lucianodinaso/ecoamateur.git" target="_blank" rel="noopener noreferrer">GitHub</a>
+          <a
+            class="link-red"
+            href="https://github.com/lucianodinaso/ecoamateur"
+            target="_blank"
+            rel="noopener noreferrer"
+          >GitHub</a>
         </li>
-
         <li>
-          <a href="https://www.linkedin.com/in/lucianodinaso/" target="_blank" rel="noopener noreferrer">LinkedIn</a>
+          <a
+            class="link-red"
+            href="https://www.linkedin.com/in/lucianodinaso/"
+            target="_blank"
+            rel="noopener noreferrer"
+          >LinkedIn</a>
         </li>
       </ul>
     </footer>
-
-
   </body>
 </html>
