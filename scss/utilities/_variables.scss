@@ -1,0 +1,46 @@
+// =========================================
+// PALETA DE COLORES INSTITUCIONAL
+// =========================================
+$color-primario: #0F2942;
+$color-secundario: #0D7A5F;
+$color-acento: #5EEAD4;
+
+$color-fondo: #F4F6F9;
+$color-superficie: #FFFFFF;
+$color-superficie-alt: #F8FAFC;
+
+$color-texto: #1E293B;
+$color-texto-suave: #475569;
+$color-texto-claro: #E2E8F0;
+$color-texto-footer: #CBD5E1;
+
+$color-borde: #CBD5E1;
+$color-borde-suave: #E2E8F0;
+
+$color-overlay-carousel: rgba(15, 41, 66, 0.85);
+$color-sombra-card: rgba(15, 41, 66, 0.08);
+$color-sombra-btn: rgba(15, 41, 66, 0.2);
+
+// =========================================
+// TIPOGRAFÍAS
+// =========================================
+$fuente-principal: 'Inter', sans-serif;
+$fuente-titulos: 'Merriweather', serif;
+
+// =========================================
+// BORDES, SOMBRAS Y TRANSICIONES
+// =========================================
+$radio-chico: 4px;
+$radio-medio: 6px;
+$radio-grande: 8px;
+
+$transicion-base: 0.25s ease;
+$transicion-rapida: 0.15s ease;
+$transicion-brand: 0.2s ease;
+
+// =========================================
+// LAYOUT Y BREAKPOINTS (MOBILE-FIRST)
+// =========================================
+$ancho-maximo-contenedor: 1120px;
+$bp-tablet: 768px;
+$bp-desktop: 1024px;

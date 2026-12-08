@@ -1,0 +1,39 @@
+@use "variables" as *;
+
+// Contenedor blanco estándar con borde y padding Mobile-First
+@mixin caja-seccion {
+  background-color: $color-superficie;
+  border: 1px solid $color-borde;
+  border-radius: $radio-grande;
+  margin-bottom: 24px;
+  padding: 20px;
+}
+
+// Efecto de elevación en hover para artículos y cards
+@mixin elevacion-hover($sombra: $color-sombra-card, $con-borde: false) {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px $sombra;
+
+  @if $con-borde {
+    border-color: $color-secundario;
+  }
+}
+
+// Contorno accesible en :focus
+@mixin focus-accesible($color: $color-acento) {
+  outline: 2px solid $color;
+  outline-offset: 2px;
+}
+
+// Media Queries Mobile-First
+@mixin tablet {
+  @media (min-width: $bp-tablet) {
+    @content;
+  }
+}
+
+@mixin desktop {
+  @media (min-width: $bp-desktop) {
+    @content;
+  }
+}
