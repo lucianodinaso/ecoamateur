@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Proyecciones | EcoAmateur</title>
+    <title>Proyecciones Económicas y Modelos Econométricos | EcoAmateur</title>
+    <meta
+      name="description"
+      content="Proyecciones económicas de Argentina elaboradas con modelos econométricos en Python: pronósticos mensuales de inflación, crecimiento del PBI, tipo de cambio y REM."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,7 +27,11 @@
   <body>
     <!-- Navbar responsiva de Bootstrap -->
     <header>
-      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+      <nav
+        class="navbar navbar-expand-lg encabezado-sitio"
+        data-bs-theme="dark"
+        aria-label="Navegación principal"
+      >
         <div class="container-fluid">
           <a class="navbar-brand nombre-web" href="../index.html">EcoAmateur</a>
           <button
@@ -63,13 +71,15 @@
 
     <!-- Cuerpo principal de la web -->
     <main class="contenedor-principal">
-      <section class="section-principal">
+      <section class="section-principal" aria-labelledby="titulo-proyecciones">
         <div class="bloque-presentacion area-presentacion">
-          <h1 class="titulo-principal">Proyecciones y Modelos Econométricos</h1>
+          <h1 id="titulo-proyecciones" class="titulo-principal">
+            Proyecciones Económicas y Modelos Econométricos
+          </h1>
           <p class="parrafo-general">
             Estimaciones estadísticas y escenarios prospectivos sobre inflación,
             tipo de cambio y crecimiento económico elaborados a partir de series
-            temporales.
+            temporales y ciencia de datos.
           </p>
         </div>
 
@@ -77,7 +87,7 @@
           <img
             class="img-principal"
             src="../img/proyeccion.jpeg"
-            alt="Gráfico de proyección y escenarios econométricos"
+            alt="Gráfico de proyección estadística y escenarios econométricos de series temporales económicas"
           />
           <figcaption class="figcaption-principal">
             Escenarios prospectivos elaborados a partir de modelos estadísticos propios.
@@ -85,9 +95,9 @@
         </figure>
       </section>
 
-      <section class="section-contenido">
+      <section class="section-contenido" aria-label="Metodología y consenso de proyecciones">
         <article class="articulo-general" data-aos="fade-up">
-          <h2 class="titulo-secundario">Horizontes de Estimación</h2>
+          <h2 class="titulo-secundario">Horizontes de Estimación Econométrica</h2>
           <p class="parrafo-general">
             Modelos cuantitativos propios desarrollados en Python para anticipar
             tendencias de corto y mediano plazo.
@@ -100,7 +110,7 @@
         </article>
 
         <article class="articulo-general" data-aos="fade-up" data-aos-delay="120">
-          <h2 class="titulo-secundario">Consenso de Mercado</h2>
+          <h2 class="titulo-secundario">Consenso de Mercado (REM y Organismos)</h2>
           <p class="parrafo-general">
             Contraste sistemático entre nuestros modelos estadísticos y las
             consultoras privadas e internacionales.
@@ -115,7 +125,7 @@
     </main>
 
     <!-- Pie de página -->
-    <footer class="pie-pagina">
+    <footer class="pie-pagina" aria-label="Pie de página e información legal">
       <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
@@ -123,7 +133,7 @@
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul class="lista-redes">
+      <ul class="lista-redes" aria-label="Enlaces externos del autor">
         <li>
           <a
             class="link-red"

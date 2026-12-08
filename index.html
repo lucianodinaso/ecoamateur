@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>EcoAmateur | La economía en bruto</title>
+    <title>EcoAmateur | Análisis Económico, Datos y Finanzas de Argentina</title>
+    <meta
+      name="description"
+      content="Análisis económico de Argentina basado en ciencia de datos y estadística. Seguimiento del balance del BCRA, reservas, dólar, PBI e indicadores financieros reales."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,7 +27,11 @@
   <body>
     <!-- Navbar responsiva de Bootstrap -->
     <header>
-      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+      <nav
+        class="navbar navbar-expand-lg encabezado-sitio"
+        data-bs-theme="dark"
+        aria-label="Navegación principal"
+      >
         <div class="container-fluid">
           <a class="navbar-brand nombre-web" href="index.html">EcoAmateur</a>
           <button
@@ -63,14 +71,16 @@
 
     <!-- Cuerpo principal de la web (mantiene CSS Grid) -->
     <main class="contenedor-principal">
-      <section class="section-principal">
+      <section class="section-principal" aria-labelledby="titulo-inicio">
         <div class="bloque-presentacion area-presentacion">
-          <h1 class="titulo-principal">Bienvenido a la economía con filtro crítico</h1>
+          <h1 id="titulo-inicio" class="titulo-principal">
+            Análisis económico de Argentina con filtro crítico
+          </h1>
           <p class="parrafo-general">
             <strong>EcoAmateur</strong> nace de la necesidad de cruzar la frontera
-            entre los titulares mediáticos y los datos reales. Aplicamos modelos de
-            ciencia de datos y rigor estadístico para decodificar el escenario
-            financiero.
+            entre los titulares mediáticos y los datos reales de la economía
+            argentina. Aplicamos modelos de ciencia de datos y rigor estadístico
+            para decodificar el escenario financiero y macroeconómico.
           </p>
         </div>
 
@@ -78,7 +88,7 @@
           <img
             class="img-principal"
             src="img/evolucion_pbi.jpg"
-            alt="Gráfico de barras de la evolución del PBI en Argentina entre 2003 y 2025 por período presidencial"
+            alt="Gráfico estadístico de barras con la evolución porcentual del Producto Bruto Interno (PBI) en Argentina entre 2003 y 2025 por período presidencial"
           />
           <figcaption class="figcaption-principal">
             Evolución porcentual del PBI argentino (2003–2025) según presidente.
@@ -86,23 +96,24 @@
         </figure>
       </section>
 
-      <section class="section-contenido grilla-inicio">
+      <section class="section-contenido grilla-inicio" aria-label="Indicadores destacados del día">
         <article class="articulo-general area-dato" data-aos="fade-up">
-          <h2 class="titulo-secundario">El dato del día: Balance del BCRA</h2>
+          <h2 class="titulo-secundario">El dato del día: Balance y reservas del BCRA</h2>
           <p class="parrafo-general">
-            Las reservas brutas del BCRA superaron los USD 48.000 millones tras
-            sumar USD 369 millones en la semana, la mayor cifra desde julio.
+            Las reservas brutas del Banco Central (BCRA) superaron los USD 48.000
+            millones tras sumar USD 369 millones en la semana, la mayor cifra
+            registrada desde julio.
           </p>
-          <h3 class="titulo-terciario">Lo que no te cuentan...</h3>
+          <h3 class="titulo-terciario">Lo que no te cuentan sobre las reservas...</h3>
           <ul class="lista-datos">
             <li>Necesidades totales: USD 24.900 millones previstos en el esquema oficial.</li>
             <li>Faltante estimado: Restan cubrir entre USD 5.000M y USD 13.300M según distintas evaluaciones privadas.</li>
-            <li>Concentración: Fuerte presión en los meses de enero y julio.</li>
+            <li>Concentración: Fuerte presión cambiaria en los meses de enero y julio.</li>
           </ul>
         </article>
 
         <article class="articulo-general area-tendencias" data-aos="fade-up" data-aos-delay="120">
-          <h2 class="titulo-secundario">Tendencias de Mercado</h2>
+          <h2 class="titulo-secundario">Tendencias del mercado financiero argentino</h2>
           <p class="parrafo-general">
             El mercado financiero argentino inició octubre con un aumento del
             riesgo país hasta los 650 puntos (máximo en casi un año), mientras los
@@ -113,13 +124,18 @@
       </section>
 
       <!-- Sección Galería con Carousel de Bootstrap -->
-      <section class="section-galeria" data-aos="fade-up">
-        <h2 class="titulo-secundario">Galería de Indicadores</h2>
+      <section class="section-galeria" data-aos="fade-up" aria-labelledby="titulo-galeria">
+        <h2 id="titulo-galeria" class="titulo-secundario">Galería de indicadores económicos</h2>
         <p class="parrafo-general">
-          Recorré los principales ejes visuales que monitoreamos en el portal.
+          Recorré los principales ejes visuales de coyuntura, mercados y macroeconomía que monitoreamos en el portal.
         </p>
 
-        <div id="carouselIndicadores" class="carousel slide galeria-carousel" data-bs-ride="carousel">
+        <div
+          id="carouselIndicadores"
+          class="carousel slide galeria-carousel"
+          data-bs-ride="carousel"
+          aria-label="Galería visual de indicadores económicos"
+        >
           <div class="carousel-indicators">
             <button
               type="button"
@@ -127,13 +143,13 @@
               data-bs-slide-to="0"
               class="active"
               aria-current="true"
-              aria-label="Coyuntura Argentina"
+              aria-label="Coyuntura económica de Argentina"
             ></button>
             <button
               type="button"
               data-bs-target="#carouselIndicadores"
               data-bs-slide-to="1"
-              aria-label="Mercados Financieros"
+              aria-label="Mercados financieros"
             ></button>
             <button
               type="button"
@@ -154,10 +170,10 @@
               <img
                 src="img/economia_argentina.jpg"
                 class="d-block w-100 img-carousel"
-                alt="Tendencias económicas de Argentina"
+                alt="Gráfico financiero de cotizaciones y tendencias económicas de Argentina superpuesto sobre la bandera nacional"
               />
               <div class="carousel-caption d-none d-md-block caption-propio">
-                <h5>Actualidad Económica</h5>
+                <h3 class="h5">Actualidad Económica</h3>
                 <p>Contraste diario entre noticias y datos oficiales.</p>
               </div>
             </div>
@@ -165,10 +181,10 @@
               <img
                 src="img/mercados_financieros.jpg"
                 class="d-block w-100 img-carousel"
-                alt="Gráficos de mercados financieros"
+                alt="Gráficos de barras y líneas financieras con indicadores porcentuales de mercados bursátiles"
               />
               <div class="carousel-caption d-none d-md-block caption-propio">
-                <h5>Mercados Financieros</h5>
+                <h3 class="h5">Mercados Financieros</h3>
                 <p>Seguimiento de brecha cambiaria, bonos soberanos y Merval.</p>
               </div>
             </div>
@@ -176,10 +192,10 @@
               <img
                 src="img/macroeconomia.jpg"
                 class="d-block w-100 img-carousel"
-                alt="Ilustración de indicadores macroeconómicos"
+                alt="Ilustración analítica de indicadores macroeconómicos, crecimiento del PBI y política monetaria"
               />
               <div class="carousel-caption d-none d-md-block caption-propio">
-                <h5>Macroeconomía</h5>
+                <h3 class="h5">Macroeconomía</h3>
                 <p>Actividad económica, inflación núcleo y resultado fiscal.</p>
               </div>
             </div>
@@ -187,10 +203,10 @@
               <img
                 src="img/evolucion_pbi.jpg"
                 class="d-block w-100 img-carousel"
-                alt="Evolución del PBI argentino 2003-2025"
+                alt="Serie histórica de variación porcentual del PBI argentino entre 2003 y 2025"
               />
               <div class="carousel-caption d-none d-md-block caption-propio">
-                <h5>Evolución del PBI</h5>
+                <h3 class="h5">Evolución del PBI</h3>
                 <p>Serie histórica de variación porcentual por período presidencial.</p>
               </div>
             </div>
@@ -219,7 +235,7 @@
     </main>
 
     <!-- Pie de página -->
-    <footer class="pie-pagina">
+    <footer class="pie-pagina" aria-label="Pie de página e información legal">
       <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
@@ -227,7 +243,7 @@
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul class="lista-redes">
+      <ul class="lista-redes" aria-label="Enlaces externos del autor">
         <li>
           <a
             class="link-red"

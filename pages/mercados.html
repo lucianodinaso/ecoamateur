@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Mercados | EcoAmateur</title>
+    <title>Mercados Financieros Argentina: Dólar MEP, CCL y Riesgo País | EcoAmateur</title>
+    <meta
+      name="description"
+      content="Cotizaciones diarias y análisis cuantitativo de mercados financieros en Argentina: dólar MEP, dólar CCL, brecha cambiaria, riesgo país EMBI+, bonos soberanos y S&P Merval."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,7 +27,11 @@
   <body>
     <!-- Navbar responsiva de Bootstrap -->
     <header>
-      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+      <nav
+        class="navbar navbar-expand-lg encabezado-sitio"
+        data-bs-theme="dark"
+        aria-label="Navegación principal"
+      >
         <div class="container-fluid">
           <a class="navbar-brand nombre-web" href="../index.html">EcoAmateur</a>
           <button
@@ -63,12 +71,15 @@
 
     <!-- Cuerpo principal de la web -->
     <main class="contenedor-principal">
-      <section class="section-principal">
+      <section class="section-principal" aria-labelledby="titulo-mercados">
         <div class="bloque-presentacion area-presentacion">
-          <h1 class="titulo-principal">Mercados Financieros</h1>
+          <h1 id="titulo-mercados" class="titulo-principal">
+            Mercados Financieros de Argentina
+          </h1>
           <p class="parrafo-general">
-            Monitoreo diario de cotizaciones cambiarias, bonos soberanos, acciones
-            locales y tasas de interés con enfoque cuantitativo.
+            Monitoreo diario de cotizaciones cambiarias (dólar MEP, CCL y
+            oficial), bonos soberanos, riesgo país, acciones locales del S&P
+            Merval y tasas de interés con enfoque cuantitativo.
           </p>
         </div>
 
@@ -76,7 +87,7 @@
           <img
             class="img-principal"
             src="../img/mercados_financieros.jpg"
-            alt="Gráficos de barras y líneas financieras con indicadores porcentuales"
+            alt="Gráficos estadísticos de barras y líneas financieras con indicadores porcentuales de cotizaciones bursátiles"
           />
           <figcaption class="figcaption-principal">
             Seguimiento cuantitativo de variables financieras y tasas de mercado.
@@ -85,8 +96,10 @@
       </section>
 
       <!-- Componente Bootstrap: Cards en grilla responsiva -->
-      <section class="section-galeria" data-aos="fade-up">
-        <h2 class="titulo-secundario">Panel de Cotizaciones de Referencia</h2>
+      <section class="section-galeria" data-aos="fade-up" aria-labelledby="titulo-panel-cotizaciones">
+        <h2 id="titulo-panel-cotizaciones" class="titulo-secundario">
+          Panel de Cotizaciones de Referencia
+        </h2>
         <p class="parrafo-general">
           Indicadores clave del mercado financiero local con actualización de cierre.
         </p>
@@ -133,12 +146,12 @@
         </div>
       </section>
 
-      <section class="section-contenido">
+      <section class="section-contenido" aria-label="Análisis por segmento financiero">
         <article class="articulo-general" data-aos="fade-up">
           <h2 class="titulo-secundario">Dólar y Brecha Cambiaria</h2>
           <p class="parrafo-general">
             Seguimiento de los tipos de cambio financieros y oficiales para evaluar
-            expectativas de devaluación y arbitrajes de corto plazo.
+            expectativas de devaluación y arbitrajes de corto plazo en Argentina.
           </p>
           <ul class="lista-datos">
             <li>Cotización del dólar oficial mayorista y minorista.</li>
@@ -151,7 +164,7 @@
           <h2 class="titulo-secundario">Renta Fija y Renta Variable</h2>
           <p class="parrafo-general">
             Análisis de paridades, tasas internas de retorno y volumen operado en
-            los principales activos argentinos.
+            los principales activos financieros argentinos.
           </p>
           <ul class="lista-datos">
             <li>Riesgo país (EMBI+) y curva de bonos soberanos en dólares.</li>
@@ -163,7 +176,7 @@
     </main>
 
     <!-- Pie de página -->
-    <footer class="pie-pagina">
+    <footer class="pie-pagina" aria-label="Pie de página e información legal">
       <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
@@ -171,7 +184,7 @@
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul class="lista-redes">
+      <ul class="lista-redes" aria-label="Enlaces externos del autor">
         <li>
           <a
             class="link-red"

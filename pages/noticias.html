@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Noticias | EcoAmateur</title>
+    <title>Noticias Económicas y Actualidad Financiera Argentina | EcoAmateur</title>
+    <meta
+      name="description"
+      content="Noticias económicas y actualidad financiera de Argentina y el mundo: licitaciones del Tesoro, política monetaria del BCRA, tasas de la FED y precios de commodities."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,7 +27,11 @@
   <body>
     <!-- Navbar responsiva de Bootstrap -->
     <header>
-      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+      <nav
+        class="navbar navbar-expand-lg encabezado-sitio"
+        data-bs-theme="dark"
+        aria-label="Navegación principal"
+      >
         <div class="container-fluid">
           <a class="navbar-brand nombre-web" href="../index.html">EcoAmateur</a>
           <button
@@ -63,12 +71,14 @@
 
     <!-- Cuerpo principal de la web (mantiene tu CSS Grid) -->
     <main class="contenedor-principal">
-      <section class="section-principal">
+      <section class="section-principal" aria-labelledby="titulo-noticias">
         <div class="bloque-presentacion area-presentacion">
-          <h1 class="titulo-principal">Noticias y Actualidad Económica</h1>
+          <h1 id="titulo-noticias" class="titulo-principal">
+            Noticias Económicas y Actualidad Financiera
+          </h1>
           <p class="parrafo-general">
-            Síntesis diaria de los hechos más relevantes de la economía local e
-            internacional, contrastados con fuentes oficiales y datos públicos.
+            Síntesis diaria de los hechos más relevantes de la economía argentina
+            e internacional, contrastados con fuentes oficiales y datos públicos.
           </p>
           <!-- Botón que dispara el Modal de Bootstrap -->
           <button
@@ -93,10 +103,10 @@
         </figure>
       </section>
 
-      <section class="section-contenido grilla-noticias">
+      <section class="section-contenido grilla-noticias" aria-label="Artículos de actualidad económica">
         <article class="articulo-general articulo-destacado area-destacada" data-aos="fade-up">
           <span class="badge badge-ecoamateur mb-2">Informe Destacado</span>
-          <h2 class="titulo-secundario">Desaceleración y Reservas</h2>
+          <h2 class="titulo-secundario">Desaceleración Inflacionaria y Reservas del BCRA</h2>
           <p class="parrafo-general">
             El seguimiento de los últimos datos oficiales muestra una divergencia
             clave entre la dinámica de precios minoristas y la acumulación neta de
@@ -108,7 +118,7 @@
             permanece puesto en el calendario de vencimientos de deuda en moneda
             extranjera del próximo semestre.
           </p>
-          <h3 class="titulo-terciario">Claves de la semana</h3>
+          <h3 class="titulo-terciario">Claves económicas de la semana</h3>
           <ul class="lista-datos">
             <li>Licitación del Tesoro: renovación de vencimientos en pesos y tasas implícitas.</li>
             <li>Sector externo: liquidación del complejo agroexportador y demanda importadora.</li>
@@ -118,7 +128,7 @@
 
         <article class="articulo-general area-local" data-aos="fade-up" data-aos-delay="100">
           <span class="badge badge-ecoamateur mb-2">Argentina</span>
-          <h2 class="titulo-secundario">Actualidad Local</h2>
+          <h2 class="titulo-secundario">Actualidad Económica Local</h2>
           <p class="parrafo-general">
             Resumen semanal de decisiones de política económica, licitaciones y
             normativa financiera en Argentina.
@@ -132,7 +142,7 @@
 
         <article class="articulo-general area-internacional" data-aos="fade-up" data-aos-delay="200">
           <span class="badge badge-ecoamateur mb-2">Global</span>
-          <h2 class="titulo-secundario">Escenario Internacional</h2>
+          <h2 class="titulo-secundario">Escenario Financiero Internacional</h2>
           <p class="parrafo-general">
             Variables globales que condicionan el flujo de capitales y los
             precios de exportación de mercados emergentes.
@@ -178,7 +188,7 @@
     </div>
 
     <!-- Pie de página -->
-    <footer class="pie-pagina">
+    <footer class="pie-pagina" aria-label="Pie de página e información legal">
       <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
@@ -186,7 +196,7 @@
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul class="lista-redes">
+      <ul class="lista-redes" aria-label="Enlaces externos del autor">
         <li>
           <a
             class="link-red"

@@ -3,7 +3,11 @@
   <head>
     <meta charset="UTF-8" />
     <meta name="viewport" content="width=device-width, initial-scale=1.0" />
-    <title>Macroeconomía | EcoAmateur</title>
+    <title>Macroeconomía Argentina: Inflación, PBI, Reservas y Déficit | EcoAmateur</title>
+    <meta
+      name="description"
+      content="Indicadores de macroeconomía argentina: evolución del PBI y EMAE, inflación IPC, resultado fiscal primario y financiero, balanza comercial y reservas del BCRA."
+    />
     <link rel="preconnect" href="https://fonts.googleapis.com" />
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
     <link
@@ -23,7 +27,11 @@
   <body>
     <!-- Navbar responsiva de Bootstrap -->
     <header>
-      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+      <nav
+        class="navbar navbar-expand-lg encabezado-sitio"
+        data-bs-theme="dark"
+        aria-label="Navegación principal"
+      >
         <div class="container-fluid">
           <a class="navbar-brand nombre-web" href="../index.html">EcoAmateur</a>
           <button
@@ -63,12 +71,15 @@
 
     <!-- Cuerpo principal de la web -->
     <main class="contenedor-principal">
-      <section class="section-principal">
+      <section class="section-principal" aria-labelledby="titulo-macro">
         <div class="bloque-presentacion area-presentacion">
-          <h1 class="titulo-principal">Macroeconomía</h1>
+          <h1 id="titulo-macro" class="titulo-principal">
+            Macroeconomía e Indicadores de Argentina
+          </h1>
           <p class="parrafo-general">
             Seguimiento de los principales indicadores agregados de la economía
-            argentina: actividad, inflación, cuentas públicas y sector externo.
+            argentina: nivel de actividad (PBI y EMAE), inflación, cuentas
+            públicas y sector externo.
           </p>
         </div>
 
@@ -76,7 +87,7 @@
           <img
             class="img-principal"
             src="../img/macroeconomia.jpg"
-            alt="Ilustración de indicadores macroeconómicos, crecimiento y política monetaria"
+            alt="Ilustración analítica de indicadores macroeconómicos, crecimiento del PBI, inflación y política monetaria"
           />
           <figcaption class="figcaption-principal">
             Monitoreo agregado de actividad económica, precios y cuentas fiscales.
@@ -84,12 +95,12 @@
         </figure>
       </section>
 
-      <section class="section-contenido">
+      <section class="section-contenido" aria-label="Ejes macroeconómicos">
         <article class="articulo-general" data-aos="fade-up">
-          <h2 class="titulo-secundario">Actividad e Inflación</h2>
+          <h2 class="titulo-secundario">Actividad Económica e Inflación (IPC)</h2>
           <p class="parrafo-general">
             Evolución del nivel general de actividad económica y dinámica de precios
-            minoristas y mayoristas.
+            minoristas y mayoristas publicada por el INDEC.
           </p>
           <ul class="lista-datos">
             <li>Producto Bruto Interno (PBI) y Estimador Mensual de Actividad (EMAE).</li>
@@ -99,10 +110,10 @@
         </article>
 
         <article class="articulo-general" data-aos="fade-up" data-aos-delay="120">
-          <h2 class="titulo-secundario">Sector Fiscal y Externo</h2>
+          <h2 class="titulo-secundario">Sector Fiscal y Balance Externo</h2>
           <p class="parrafo-general">
             Monitoreo de la sostenibilidad de las cuentas públicas y el flujo de
-            divisas de la balanza de pagos.
+            divisas de la balanza de pagos de Argentina.
           </p>
           <ul class="lista-datos">
             <li>Resultado fiscal primario y financiero del Sector Público Nacional.</li>
@@ -114,7 +125,7 @@
     </main>
 
     <!-- Pie de página -->
-    <footer class="pie-pagina">
+    <footer class="pie-pagina" aria-label="Pie de página e información legal">
       <p class="pie-pagina-legal">
         <small>
           © 2026 EcoAmateur — Dominio registrado en NIC Argentina. Toda la
@@ -122,7 +133,7 @@
           licencia Creative Commons Atribución (CC BY).
         </small>
       </p>
-      <ul class="lista-redes">
+      <ul class="lista-redes" aria-label="Enlaces externos del autor">
         <li>
           <a
             class="link-red"
