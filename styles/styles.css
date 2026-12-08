@@ -17,48 +17,62 @@ body {
 }
 
 /* =========================================
-   2. ENCABEZADO Y NAVBAR FLEXIBLE (MOBILE)
+   2. ENCABEZADO Y NAVBAR DE BOOTSTRAP PERSONALIZADA
    ========================================= */
 .encabezado-sitio {
-  display: flex;
-  flex-direction: column;
-  align-items: center;
-  gap: 14px;
   background-color: #0F2942;
   border-bottom: 4px solid #0D7A5F;
-  color: #FFFFFF;
-  padding: 18px 20px;
+  padding: 14px 20px;
 }
 
 .nombre-web {
+  color: #FFFFFF;
   font-family: 'Merriweather', serif;
   font-size: 1.6rem;
   font-weight: 900;
   letter-spacing: 0.5px;
+  transition: color 0.25s ease, transform 0.2s ease;
+}
+
+.nombre-web:hover,
+.nombre-web:focus {
+  color: #5EEAD4;
+}
+
+.nombre-web:active {
+  transform: scale(0.97);
 }
 
 .nav-lista {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  flex-wrap: wrap;
   gap: 8px;
-  list-style: none;
 }
 
-.nav-link {
-  display: inline-block;
+.encabezado-sitio .nav-link {
   color: #E2E8F0;
   font-size: 0.95rem;
   font-weight: 600;
-  padding: 6px 10px;
-  text-decoration: none;
+  padding: 8px 12px;
+  border-radius: 4px;
+  transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
 }
 
-.nav-link:hover {
+.encabezado-sitio .nav-link:hover {
   background-color: #0D7A5F;
-  border-radius: 4px;
   color: #FFFFFF;
+}
+
+.encabezado-sitio .nav-link:focus {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 2px;
+  color: #FFFFFF;
+}
+
+.encabezado-sitio .nav-link:active {
+  transform: scale(0.96);
+}
+
+.encabezado-sitio .nav-link.active {
+  color: #5EEAD4;
 }
 
 /* =========================================
@@ -180,6 +194,13 @@ body {
   border: 1px solid #E2E8F0;
   border-radius: 8px;
   padding: 20px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
+}
+
+.articulo-general:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 41, 66, 0.08);
+  border-color: #0D7A5F;
 }
 
 .articulo-destacado {
@@ -200,6 +221,7 @@ body {
   border-radius: 6px;
   padding: 16px;
   text-align: center;
+  margin: 0;
 }
 
 .img-principal {
@@ -217,7 +239,101 @@ body {
 }
 
 /* =========================================
-   6. PIE DE PÁGINA (FOOTER)
+   6. COMPONENTES BOOTSTRAP PERSONALIZADOS
+   ========================================= */
+.section-galeria {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  padding: 20px;
+}
+
+.galeria-carousel {
+  border-radius: 8px;
+  overflow: hidden;
+  border: 1px solid #CBD5E1;
+  background-color: #0F2942;
+}
+
+.img-carousel {
+  height: 260px;
+  object-fit: cover;
+  object-position: center;
+}
+
+.caption-propio {
+  background-color: rgba(15, 41, 66, 0.85);
+  border-radius: 6px;
+  padding: 12px 16px;
+}
+
+.btn-ecoamateur {
+  background-color: #0D7A5F;
+  color: #FFFFFF;
+  font-weight: 600;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+
+.btn-ecoamateur:hover {
+  background-color: #0F2942;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.2);
+}
+
+.btn-ecoamateur:focus {
+  outline: 2px solid #0D7A5F;
+  outline-offset: 2px;
+  background-color: #0F2942;
+  color: #FFFFFF;
+}
+
+.btn-ecoamateur:active {
+  transform: scale(0.96);
+}
+
+.badge-ecoamateur {
+  background-color: #0F2942;
+  color: #5EEAD4;
+  font-weight: 600;
+  padding: 6px 10px;
+}
+
+.card-indicador {
+  background-color: #F8FAFC;
+  border: 1px solid #E2E8F0;
+  border-top: 4px solid #0D7A5F;
+  border-radius: 8px;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+
+.card-indicador:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 18px rgba(15, 41, 66, 0.08);
+}
+
+.valor-indicador {
+  color: #0F2942;
+  font-family: 'Merriweather', serif;
+  font-size: 1.6rem;
+  font-weight: 900;
+}
+
+.modal-ecoamateur .modal-header {
+  background-color: #0F2942;
+  color: #FFFFFF;
+  border-bottom: 3px solid #0D7A5F;
+}
+
+.modal-ecoamateur .btn-close {
+  filter: invert(1);
+}
+
+/* =========================================
+   7. PIE DE PÁGINA (FOOTER)
    ========================================= */
 .pie-pagina {
   background-color: #0F2942;
@@ -237,34 +353,43 @@ body {
   align-items: center;
   gap: 24px;
   list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
 .link-red {
   color: #5EEAD4;
   font-weight: 600;
   text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.25s ease, background-color 0.25s ease;
 }
 
 .link-red:hover {
-  text-decoration: underline;
+  color: #FFFFFF;
+  background-color: #0D7A5F;
+}
+
+.link-red:focus {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 2px;
+}
+
+.link-red:active {
+  opacity: 0.8;
 }
 
 /* =========================================
-   7. MEDIA QUERY: TABLET (min-width: 768px)
+   8. MEDIA QUERY: TABLET (min-width: 768px)
    ========================================= */
 @media (min-width: 768px) {
   .encabezado-sitio {
-    flex-direction: row;
-    justify-content: space-between;
-    padding: 20px 32px;
+    padding: 16px 32px;
   }
 
   .nombre-web {
     font-size: 1.75rem;
-  }
-
-  .nav-lista {
-    gap: 14px;
   }
 
   .contenedor-principal {
@@ -273,7 +398,8 @@ body {
   }
 
   .section-principal,
-  .section-contenido {
+  .section-contenido,
+  .section-galeria {
     padding: 24px;
     gap: 24px;
   }
@@ -282,7 +408,6 @@ body {
     font-size: 2rem;
   }
 
-  /* Dos columnas fluidas para secciones de contenido */
   .section-contenido {
     grid-template-columns: 1fr 1fr;
   }
@@ -296,10 +421,14 @@ body {
       "destacada destacada"
       "local internacional";
   }
+
+  .img-carousel {
+    height: 360px;
+  }
 }
 
 /* =========================================
-   8. MEDIA QUERY: DESKTOP (min-width: 1024px)
+   9. MEDIA QUERY: DESKTOP (min-width: 1024px)
    ========================================= */
 @media (min-width: 1024px) {
   .contenedor-principal {
@@ -313,7 +442,8 @@ body {
     padding: 32px;
   }
 
-  .section-contenido {
+  .section-contenido,
+  .section-galeria {
     padding: 32px;
   }
 
@@ -330,11 +460,14 @@ body {
     grid-template-areas: "dato tendencias";
   }
 
-  /* Layout editorial asimétrico en escritorio */
   .grilla-noticias {
     grid-template-columns: 1.6fr 1fr;
     grid-template-areas:
       "destacada local"
       "destacada internacional";
+  }
+
+  .img-carousel {
+    height: 440px;
   }
 }
