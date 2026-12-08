@@ -4,8 +4,8 @@
 .pie-pagina {
   background-color: $color-primario;
   color: $color-texto-footer;
-  margin-top: 40px;
-  padding: 24px 20px;
+  margin-top: $espaciado-base * 2.5; // 40px
+  padding: ($espaciado-base * 1.5) ($espaciado-base * 1.25);
   text-align: center;
 }
 
@@ -15,9 +15,10 @@
 
 .lista-redes {
   display: flex;
+  flex-wrap: wrap;
   justify-content: center;
   align-items: center;
-  gap: 24px;
+  gap: $espaciado-base * 1.5; // 24px
   list-style: none;
   padding: 0;
   margin: 0;

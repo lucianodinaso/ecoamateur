@@ -1,46 +1,122 @@
-/* =========================================
-   1. RESET BÁSICO Y ESTILOS GENERALES (MOBILE-FIRST)
-   ========================================= */
 * {
   margin: 0;
   padding: 0;
   box-sizing: border-box;
 }
 
+html,
+body {
+  max-width: 100%;
+  overflow-x: hidden;
+}
+
 body {
   background-color: #F4F6F9;
   color: #1E293B;
-  font-family: 'Inter', sans-serif;
+  font-family: "Inter", sans-serif;
   font-size: 16px;
   font-weight: 400;
   line-height: 1.6;
 }
 
-/* =========================================
-   2. ENCABEZADO Y NAVBAR DE BOOTSTRAP PERSONALIZADA
-   ========================================= */
+img {
+  max-width: 100%;
+  height: auto;
+}
+
+@keyframes entradaSuave {
+  from {
+    opacity: 0;
+    transform: translateY(12px);
+  }
+  to {
+    opacity: 1;
+    transform: translateY(0);
+  }
+}
+
+.titulo-principal {
+  color: #0F2942;
+  font-family: "Merriweather", serif;
+  font-size: 1.55rem;
+  font-weight: 900;
+  line-height: 1.25;
+  margin-bottom: 14px;
+  overflow-wrap: break-word;
+}
+@media (min-width: 768px) {
+  .titulo-principal {
+    font-size: 2rem;
+  }
+}
+@media (min-width: 1024px) {
+  .titulo-principal {
+    font-size: 2.25rem;
+  }
+}
+
+.titulo-secundario {
+  border-left: 4px solid #0D7A5F;
+  color: #0F2942;
+  font-family: "Merriweather", serif;
+  font-size: 1.25rem;
+  font-weight: 700;
+  margin-bottom: 12px;
+  padding-left: 12px;
+  overflow-wrap: break-word;
+}
+@media (min-width: 768px) {
+  .titulo-secundario {
+    font-size: 1.35rem;
+  }
+}
+@media (min-width: 1024px) {
+  .titulo-secundario {
+    font-size: 1.5rem;
+  }
+}
+
+.titulo-terciario {
+  color: #0D7A5F;
+  font-family: "Inter", sans-serif;
+  font-size: 1.1rem;
+  font-weight: 700;
+  margin: 16px 0 8px 0;
+}
+
+.parrafo-general {
+  margin-bottom: 14px;
+}
+
 .encabezado-sitio {
   background-color: #0F2942;
   border-bottom: 4px solid #0D7A5F;
   padding: 14px 20px;
 }
+@media (min-width: 768px) {
+  .encabezado-sitio {
+    padding: 16px 32px;
+  }
+}
 
 .nombre-web {
   color: #FFFFFF;
-  font-family: 'Merriweather', serif;
+  font-family: "Merriweather", serif;
   font-size: 1.6rem;
   font-weight: 900;
   letter-spacing: 0.5px;
   transition: color 0.25s ease, transform 0.2s ease;
 }
-
-.nombre-web:hover,
-.nombre-web:focus {
+.nombre-web:hover, .nombre-web:focus {
   color: #5EEAD4;
 }
-
 .nombre-web:active {
   transform: scale(0.97);
+}
+@media (min-width: 768px) {
+  .nombre-web {
+    font-size: 1.75rem;
+  }
 }
 
 .nav-lista {
@@ -55,47 +131,64 @@ body {
   border-radius: 4px;
   transition: background-color 0.25s ease, color 0.25s ease, transform 0.15s ease;
 }
-
 .encabezado-sitio .nav-link:hover {
   background-color: #0D7A5F;
   color: #FFFFFF;
 }
-
 .encabezado-sitio .nav-link:focus {
   outline: 2px solid #5EEAD4;
   outline-offset: 2px;
   color: #FFFFFF;
 }
-
 .encabezado-sitio .nav-link:active {
   transform: scale(0.96);
 }
-
 .encabezado-sitio .nav-link.active {
   color: #5EEAD4;
 }
 
-/* =========================================
-   3. CONTENEDOR PRINCIPAL Y GRILLAS BASE (1 COLUMNA)
-   ========================================= */
 .contenedor-principal {
   margin: 20px auto;
   max-width: 1120px;
   padding: 0 16px;
 }
+@media (min-width: 768px) {
+  .contenedor-principal {
+    margin: 28px auto;
+    padding: 0 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .contenedor-principal {
+    margin: 36px auto;
+  }
+}
 
 .section-principal {
-  display: grid;
-  grid-template-columns: 1fr;
-  grid-template-areas:
-    "presentacion"
-    "grafico";
-  gap: 20px;
   background-color: #FFFFFF;
   border: 1px solid #CBD5E1;
   border-radius: 8px;
   margin-bottom: 24px;
   padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas: "presentacion" "grafico";
+  gap: 20px;
+  animation: entradaSuave 0.6s ease forwards;
+}
+@media (min-width: 768px) {
+  .section-principal {
+    padding: 24px;
+    gap: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .section-principal {
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-areas: "presentacion grafico";
+    align-items: center;
+    padding: 32px;
+  }
 }
 
 .area-presentacion {
@@ -107,21 +200,41 @@ body {
 }
 
 .section-contenido {
-  display: grid;
-  grid-template-columns: 1fr;
-  gap: 20px;
   background-color: #FFFFFF;
   border: 1px solid #CBD5E1;
   border-radius: 8px;
   margin-bottom: 24px;
   padding: 20px;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+}
+@media (min-width: 768px) {
+  .section-contenido {
+    padding: 24px;
+    gap: 24px;
+    grid-template-columns: 1fr 1fr;
+  }
+}
+@media (min-width: 1024px) {
+  .section-contenido {
+    padding: 32px;
+  }
 }
 
-/* Grilla específica de index.html */
 .grilla-inicio {
-  grid-template-areas:
-    "dato"
-    "tendencias";
+  grid-template-areas: "dato" "tendencias";
+}
+@media (min-width: 768px) {
+  .grilla-inicio {
+    grid-template-areas: "dato tendencias";
+  }
+}
+@media (min-width: 1024px) {
+  .grilla-inicio {
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-areas: "dato tendencias";
+  }
 }
 
 .area-dato {
@@ -132,12 +245,19 @@ body {
   grid-area: tendencias;
 }
 
-/* Grilla específica de pages/noticias.html */
 .grilla-noticias {
-  grid-template-areas:
-    "destacada"
-    "local"
-    "internacional";
+  grid-template-areas: "destacada" "local" "internacional";
+}
+@media (min-width: 768px) {
+  .grilla-noticias {
+    grid-template-areas: "destacada destacada" "local internacional";
+  }
+}
+@media (min-width: 1024px) {
+  .grilla-noticias {
+    grid-template-columns: 1.6fr 1fr;
+    grid-template-areas: "destacada local" "destacada internacional";
+  }
 }
 
 .area-destacada {
@@ -152,51 +272,119 @@ body {
   grid-area: internacional;
 }
 
-/* =========================================
-   4. TIPOGRAFÍA
-   ========================================= */
-.titulo-principal {
-  color: #0F2942;
-  font-family: 'Merriweather', serif;
-  font-size: 1.75rem;
-  font-weight: 900;
-  line-height: 1.25;
-  margin-bottom: 14px;
+.section-galeria {
+  background-color: #FFFFFF;
+  border: 1px solid #CBD5E1;
+  border-radius: 8px;
+  margin-bottom: 24px;
+  padding: 20px;
+}
+@media (min-width: 768px) {
+  .section-galeria {
+    padding: 24px;
+    gap: 24px;
+  }
+}
+@media (min-width: 1024px) {
+  .section-galeria {
+    padding: 32px;
+  }
 }
 
-.titulo-secundario {
-  border-left: 4px solid #0D7A5F;
-  color: #0F2942;
-  font-family: 'Merriweather', serif;
-  font-size: 1.35rem;
-  font-weight: 700;
+.pie-pagina {
+  background-color: #0F2942;
+  color: #CBD5E1;
+  margin-top: 40px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.pie-pagina-legal {
   margin-bottom: 12px;
-  padding-left: 12px;
 }
 
-.titulo-terciario {
-  color: #0D7A5F;
-  font-family: 'Inter', sans-serif;
-  font-size: 1.1rem;
-  font-weight: 700;
-  margin: 16px 0 8px 0;
+.lista-redes {
+  display: flex;
+  flex-wrap: wrap;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
 }
 
-.parrafo-general {
-  margin-bottom: 14px;
+.link-red {
+  color: #5EEAD4;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: 4px;
+  transition: color 0.25s ease, background-color 0.25s ease;
+}
+.link-red:hover {
+  color: #FFFFFF;
+  background-color: #0D7A5F;
+}
+.link-red:focus {
+  outline: 2px solid #5EEAD4;
+  outline-offset: 2px;
+}
+.link-red:active {
+  opacity: 0.8;
 }
 
-/* =========================================
-   5. ARTÍCULOS, LISTAS E IMÁGENES
-   ========================================= */
-.articulo-general {
+@keyframes pulsoBadge {
+  0%, 100% {
+    box-shadow: 0 0 0 0 rgba(94, 234, 212, 0.35);
+  }
+  50% {
+    box-shadow: 0 0 0 5px rgba(94, 234, 212, 0);
+  }
+}
+
+.btn-ecoamateur {
+  background-color: #0D7A5F;
+  color: #FFFFFF;
+  font-weight: 600;
+  border: none;
+  padding: 10px 18px;
+  border-radius: 6px;
+  transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
+}
+.btn-ecoamateur:hover {
+  background-color: #0F2942;
+  color: #FFFFFF;
+  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.2);
+}
+.btn-ecoamateur:focus {
+  outline: 2px solid #0D7A5F;
+  outline-offset: 2px;
+  background-color: #0F2942;
+  color: #FFFFFF;
+}
+.btn-ecoamateur:active {
+  transform: scale(0.96);
+}
+
+.badge-ecoamateur {
+  background-color: #0F2942;
+  color: #5EEAD4;
+  font-weight: 600;
+  padding: 6px 10px;
+  animation: pulsoBadge 2.8s ease-in-out infinite;
+}
+
+.card-indicador, .figure-principal, .articulo-general {
   background-color: #F8FAFC;
   border: 1px solid #E2E8F0;
   border-radius: 8px;
+}
+
+.articulo-general {
   padding: 20px;
   transition: transform 0.25s ease, box-shadow 0.25s ease, border-color 0.25s ease;
 }
-
 .articulo-general:hover {
   transform: translateY(-4px);
   box-shadow: 0 8px 20px rgba(15, 41, 66, 0.08);
@@ -210,14 +398,11 @@ body {
 .lista-datos {
   margin: 12px 0 16px 20px;
 }
-
 .lista-datos li {
   margin-bottom: 8px;
 }
 
 .figure-principal {
-  background-color: #F8FAFC;
-  border: 1px solid #E2E8F0;
   border-radius: 6px;
   padding: 16px;
   text-align: center;
@@ -238,15 +423,26 @@ body {
   font-style: italic;
 }
 
-/* =========================================
-   6. COMPONENTES BOOTSTRAP PERSONALIZADOS
-   ========================================= */
-.section-galeria {
-  background-color: #FFFFFF;
-  border: 1px solid #CBD5E1;
-  border-radius: 8px;
-  margin-bottom: 24px;
-  padding: 20px;
+.card-indicador {
+  border-top: 4px solid #0D7A5F;
+  transition: transform 0.25s ease, box-shadow 0.25s ease;
+}
+.card-indicador:hover {
+  transform: translateY(-4px);
+  box-shadow: 0 8px 20px rgba(15, 41, 66, 0.08);
+}
+
+.valor-indicador {
+  color: #0F2942;
+  font-family: "Merriweather", serif;
+  font-size: 1.5rem;
+  font-weight: 900;
+  overflow-wrap: break-word;
+}
+@media (min-width: 768px) {
+  .valor-indicador {
+    font-size: 1.6rem;
+  }
 }
 
 .galeria-carousel {
@@ -261,6 +457,16 @@ body {
   object-fit: cover;
   object-position: center;
 }
+@media (min-width: 768px) {
+  .img-carousel {
+    height: 360px;
+  }
+}
+@media (min-width: 1024px) {
+  .img-carousel {
+    height: 440px;
+  }
+}
 
 .caption-propio {
   background-color: rgba(15, 41, 66, 0.85);
@@ -268,206 +474,11 @@ body {
   padding: 12px 16px;
 }
 
-.btn-ecoamateur {
-  background-color: #0D7A5F;
-  color: #FFFFFF;
-  font-weight: 600;
-  border: none;
-  padding: 10px 18px;
-  border-radius: 6px;
-  transition: background-color 0.25s ease, transform 0.15s ease, box-shadow 0.25s ease;
-}
-
-.btn-ecoamateur:hover {
-  background-color: #0F2942;
-  color: #FFFFFF;
-  box-shadow: 0 4px 12px rgba(15, 41, 66, 0.2);
-}
-
-.btn-ecoamateur:focus {
-  outline: 2px solid #0D7A5F;
-  outline-offset: 2px;
-  background-color: #0F2942;
-  color: #FFFFFF;
-}
-
-.btn-ecoamateur:active {
-  transform: scale(0.96);
-}
-
-.badge-ecoamateur {
-  background-color: #0F2942;
-  color: #5EEAD4;
-  font-weight: 600;
-  padding: 6px 10px;
-}
-
-.card-indicador {
-  background-color: #F8FAFC;
-  border: 1px solid #E2E8F0;
-  border-top: 4px solid #0D7A5F;
-  border-radius: 8px;
-  transition: transform 0.25s ease, box-shadow 0.25s ease;
-}
-
-.card-indicador:hover {
-  transform: translateY(-4px);
-  box-shadow: 0 8px 18px rgba(15, 41, 66, 0.08);
-}
-
-.valor-indicador {
-  color: #0F2942;
-  font-family: 'Merriweather', serif;
-  font-size: 1.6rem;
-  font-weight: 900;
-}
-
 .modal-ecoamateur .modal-header {
   background-color: #0F2942;
   color: #FFFFFF;
   border-bottom: 3px solid #0D7A5F;
 }
-
 .modal-ecoamateur .btn-close {
   filter: invert(1);
-}
-
-/* =========================================
-   7. PIE DE PÁGINA (FOOTER)
-   ========================================= */
-.pie-pagina {
-  background-color: #0F2942;
-  color: #CBD5E1;
-  margin-top: 40px;
-  padding: 24px 20px;
-  text-align: center;
-}
-
-.pie-pagina-legal {
-  margin-bottom: 12px;
-}
-
-.lista-redes {
-  display: flex;
-  justify-content: center;
-  align-items: center;
-  gap: 24px;
-  list-style: none;
-  padding: 0;
-  margin: 0;
-}
-
-.link-red {
-  color: #5EEAD4;
-  font-weight: 600;
-  text-decoration: none;
-  padding: 4px 8px;
-  border-radius: 4px;
-  transition: color 0.25s ease, background-color 0.25s ease;
-}
-
-.link-red:hover {
-  color: #FFFFFF;
-  background-color: #0D7A5F;
-}
-
-.link-red:focus {
-  outline: 2px solid #5EEAD4;
-  outline-offset: 2px;
-}
-
-.link-red:active {
-  opacity: 0.8;
-}
-
-/* =========================================
-   8. MEDIA QUERY: TABLET (min-width: 768px)
-   ========================================= */
-@media (min-width: 768px) {
-  .encabezado-sitio {
-    padding: 16px 32px;
-  }
-
-  .nombre-web {
-    font-size: 1.75rem;
-  }
-
-  .contenedor-principal {
-    margin: 28px auto;
-    padding: 0 24px;
-  }
-
-  .section-principal,
-  .section-contenido,
-  .section-galeria {
-    padding: 24px;
-    gap: 24px;
-  }
-
-  .titulo-principal {
-    font-size: 2rem;
-  }
-
-  .section-contenido {
-    grid-template-columns: 1fr 1fr;
-  }
-
-  .grilla-inicio {
-    grid-template-areas: "dato tendencias";
-  }
-
-  .grilla-noticias {
-    grid-template-areas:
-      "destacada destacada"
-      "local internacional";
-  }
-
-  .img-carousel {
-    height: 360px;
-  }
-}
-
-/* =========================================
-   9. MEDIA QUERY: DESKTOP (min-width: 1024px)
-   ========================================= */
-@media (min-width: 1024px) {
-  .contenedor-principal {
-    margin: 36px auto;
-  }
-
-  .section-principal {
-    grid-template-columns: 1.2fr 1fr;
-    grid-template-areas: "presentacion grafico";
-    align-items: center;
-    padding: 32px;
-  }
-
-  .section-contenido,
-  .section-galeria {
-    padding: 32px;
-  }
-
-  .titulo-principal {
-    font-size: 2.25rem;
-  }
-
-  .titulo-secundario {
-    font-size: 1.5rem;
-  }
-
-  .grilla-inicio {
-    grid-template-columns: 1.3fr 1fr;
-    grid-template-areas: "dato tendencias";
-  }
-
-  .grilla-noticias {
-    grid-template-columns: 1.6fr 1fr;
-    grid-template-areas:
-      "destacada local"
-      "destacada internacional";
-  }
-
-  .img-carousel {
-    height: 440px;
-  }
 }

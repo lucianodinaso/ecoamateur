@@ -1,12 +1,52 @@
 @use "variables" as *;
 
+// =========================================
+// PLACEHOLDER PARA HERENCIA CON @extend
+// =========================================
+%tarjeta-superficie {
+  background-color: $color-superficie-alt;
+  border: 1px solid $color-borde-suave;
+  border-radius: $radio-grande;
+}
+
+// =========================================
+// MIXINS REUTILIZABLES Y CON PARÁMETROS
+// =========================================
+
 // Contenedor blanco estándar con borde y padding Mobile-First
 @mixin caja-seccion {
   background-color: $color-superficie;
   border: 1px solid $color-borde;
   border-radius: $radio-grande;
-  margin-bottom: 24px;
-  padding: 20px;
+  margin-bottom: $espaciado-base * 1.5; // 24px usando operador *
+  padding: $espaciado-base * 1.25;      // 20px usando operador *
+}
+
+// Mixin con parámetros para variantes de botones
+@mixin boton-variante($bg, $bg-hover, $color-texto: $color-superficie) {
+  background-color: $bg;
+  color: $color-texto;
+  font-weight: 600;
+  border: none;
+  padding: ($espaciado-base * 0.625) ($espaciado-base * 1.125); // 10px 18px
+  border-radius: $radio-medio;
+  transition: background-color $transicion-base, transform $transicion-rapida, box-shadow $transicion-base;
+
+  &:hover {
+    background-color: $bg-hover;
+    color: $color-texto;
+    box-shadow: 0 4px 12px $color-sombra-btn;
+  }
+
+  &:focus {
+    @include focus-accesible($bg);
+    background-color: $bg-hover;
+    color: $color-texto;
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
 }
 
 // Efecto de elevación en hover para artículos y cards

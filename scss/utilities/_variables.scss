@@ -28,8 +28,11 @@ $fuente-principal: 'Inter', sans-serif;
 $fuente-titulos: 'Merriweather', serif;
 
 // =========================================
-// BORDES, SOMBRAS Y TRANSICIONES
+// ESPACIADOS, MEDIDAS BASE Y RADIOS (PARA OPERADORES)
 // =========================================
+$espaciado-base: 16px;
+$altura-carousel-base: 260px;
+
 $radio-chico: 4px;
 $radio-medio: 6px;
 $radio-grande: 8px;

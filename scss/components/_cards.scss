@@ -2,10 +2,8 @@
 @use "../utilities/mixins" as *;
 
 .articulo-general {
-  background-color: $color-superficie-alt;
-  border: 1px solid $color-borde-suave;
-  border-radius: $radio-grande;
-  padding: 20px;
+  @extend %tarjeta-superficie;
+  padding: $espaciado-base * 1.25;
   transition: transform $transicion-base, box-shadow $transicion-base, border-color $transicion-base;
 
   &:hover {
@@ -18,18 +16,17 @@
 }
 
 .lista-datos {
-  margin: 12px 0 16px 20px;
+  margin: 12px 0 $espaciado-base 20px;
 
   li {
-    margin-bottom: 8px;
+    margin-bottom: $espaciado-base * 0.5;
   }
 }
 
 .figure-principal {
-  background-color: $color-superficie-alt;
-  border: 1px solid $color-borde-suave;
+  @extend %tarjeta-superficie;
   border-radius: $radio-medio;
-  padding: 16px;
+  padding: $espaciado-base;
   text-align: center;
   margin: 0;
 }
@@ -49,21 +46,23 @@
 }
 
 .card-indicador {
-  background-color: $color-superficie-alt;
-  border: 1px solid $color-borde-suave;
+  @extend %tarjeta-superficie;
   border-top: 4px solid $color-secundario;
-  border-radius: $radio-grande;
   transition: transform $transicion-base, box-shadow $transicion-base;
 
   &:hover {
-    transform: translateY(-4px);
-    box-shadow: 0 8px 18px $color-sombra-card;
+    @include elevacion-hover($color-sombra-card, false);
   }
 }
 
 .valor-indicador {
   color: $color-primario;
   font-family: $fuente-titulos;
-  font-size: 1.6rem;
+  font-size: 1.5rem;
   font-weight: 900;
+  overflow-wrap: break-word;
+
+  @include tablet {
+    font-size: 1.6rem;
+  }
 }
