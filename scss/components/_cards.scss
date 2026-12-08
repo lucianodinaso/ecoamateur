@@ -1,0 +1,69 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.articulo-general {
+  background-color: $color-superficie-alt;
+  border: 1px solid $color-borde-suave;
+  border-radius: $radio-grande;
+  padding: 20px;
+  transition: transform $transicion-base, box-shadow $transicion-base, border-color $transicion-base;
+
+  &:hover {
+    @include elevacion-hover($color-sombra-card, true);
+  }
+}
+
+.articulo-destacado {
+  border-top: 4px solid $color-secundario;
+}
+
+.lista-datos {
+  margin: 12px 0 16px 20px;
+
+  li {
+    margin-bottom: 8px;
+  }
+}
+
+.figure-principal {
+  background-color: $color-superficie-alt;
+  border: 1px solid $color-borde-suave;
+  border-radius: $radio-medio;
+  padding: 16px;
+  text-align: center;
+  margin: 0;
+}
+
+.img-principal {
+  display: block;
+  height: auto;
+  margin: 0 auto 12px auto;
+  max-width: 100%;
+  border-radius: $radio-chico;
+}
+
+.figcaption-principal {
+  color: $color-texto-suave;
+  font-size: 0.9rem;
+  font-style: italic;
+}
+
+.card-indicador {
+  background-color: $color-superficie-alt;
+  border: 1px solid $color-borde-suave;
+  border-top: 4px solid $color-secundario;
+  border-radius: $radio-grande;
+  transition: transform $transicion-base, box-shadow $transicion-base;
+
+  &:hover {
+    transform: translateY(-4px);
+    box-shadow: 0 8px 18px $color-sombra-card;
+  }
+}
+
+.valor-indicador {
+  color: $color-primario;
+  font-family: $fuente-titulos;
+  font-size: 1.6rem;
+  font-weight: 900;
+}

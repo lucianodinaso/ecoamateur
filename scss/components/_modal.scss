@@ -1,0 +1,13 @@
+@use "../utilities/variables" as *;
+
+.modal-ecoamateur {
+  .modal-header {
+    background-color: $color-primario;
+    color: $color-superficie;
+    border-bottom: 3px solid $color-secundario;
+  }
+
+  .btn-close {
+    filter: invert(1);
+  }
+}

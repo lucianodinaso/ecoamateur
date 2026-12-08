@@ -1,0 +1,46 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.pie-pagina {
+  background-color: $color-primario;
+  color: $color-texto-footer;
+  margin-top: 40px;
+  padding: 24px 20px;
+  text-align: center;
+}
+
+.pie-pagina-legal {
+  margin-bottom: 12px;
+}
+
+.lista-redes {
+  display: flex;
+  justify-content: center;
+  align-items: center;
+  gap: 24px;
+  list-style: none;
+  padding: 0;
+  margin: 0;
+}
+
+.link-red {
+  color: $color-acento;
+  font-weight: 600;
+  text-decoration: none;
+  padding: 4px 8px;
+  border-radius: $radio-chico;
+  transition: color $transicion-base, background-color $transicion-base;
+
+  &:hover {
+    color: $color-superficie;
+    background-color: $color-secundario;
+  }
+
+  &:focus {
+    @include focus-accesible($color-acento);
+  }
+
+  &:active {
+    opacity: 0.8;
+  }
+}

@@ -1,0 +1,35 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.btn-ecoamateur {
+  background-color: $color-secundario;
+  color: $color-superficie;
+  font-weight: 600;
+  border: none;
+  padding: 10px 18px;
+  border-radius: $radio-medio;
+  transition: background-color $transicion-base, transform $transicion-rapida, box-shadow $transicion-base;
+
+  &:hover {
+    background-color: $color-primario;
+    color: $color-superficie;
+    box-shadow: 0 4px 12px $color-sombra-btn;
+  }
+
+  &:focus {
+    @include focus-accesible($color-secundario);
+    background-color: $color-primario;
+    color: $color-superficie;
+  }
+
+  &:active {
+    transform: scale(0.96);
+  }
+}
+
+.badge-ecoamateur {
+  background-color: $color-primario;
+  color: $color-acento;
+  font-weight: 600;
+  padding: 6px 10px;
+}

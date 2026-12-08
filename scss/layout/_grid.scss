@@ -1,0 +1,134 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.contenedor-principal {
+  margin: 20px auto;
+  max-width: $ancho-maximo-contenedor;
+  padding: 0 16px;
+
+  @include tablet {
+    margin: 28px auto;
+    padding: 0 24px;
+  }
+
+  @include desktop {
+    margin: 36px auto;
+  }
+}
+
+.section-principal {
+  @include caja-seccion;
+  display: grid;
+  grid-template-columns: 1fr;
+  grid-template-areas:
+    "presentacion"
+    "grafico";
+  gap: 20px;
+
+  @include tablet {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  @include desktop {
+    grid-template-columns: 1.2fr 1fr;
+    grid-template-areas: "presentacion grafico";
+    align-items: center;
+    padding: 32px;
+  }
+}
+
+.area-presentacion {
+  grid-area: presentacion;
+}
+
+.area-grafico {
+  grid-area: grafico;
+}
+
+.section-contenido {
+  @include caja-seccion;
+  display: grid;
+  grid-template-columns: 1fr;
+  gap: 20px;
+
+  @include tablet {
+    padding: 24px;
+    gap: 24px;
+    grid-template-columns: 1fr 1fr;
+  }
+
+  @include desktop {
+    padding: 32px;
+  }
+}
+
+// Grilla específica de index.html
+.grilla-inicio {
+  grid-template-areas:
+    "dato"
+    "tendencias";
+
+  @include tablet {
+    grid-template-areas: "dato tendencias";
+  }
+
+  @include desktop {
+    grid-template-columns: 1.3fr 1fr;
+    grid-template-areas: "dato tendencias";
+  }
+}
+
+.area-dato {
+  grid-area: dato;
+}
+
+.area-tendencias {
+  grid-area: tendencias;
+}
+
+// Grilla específica de pages/noticias.html
+.grilla-noticias {
+  grid-template-areas:
+    "destacada"
+    "local"
+    "internacional";
+
+  @include tablet {
+    grid-template-areas:
+      "destacada destacada"
+      "local internacional";
+  }
+
+  @include desktop {
+    grid-template-columns: 1.6fr 1fr;
+    grid-template-areas:
+      "destacada local"
+      "destacada internacional";
+  }
+}
+
+.area-destacada {
+  grid-area: destacada;
+}
+
+.area-local {
+  grid-area: local;
+}
+
+.area-internacional {
+  grid-area: internacional;
+}
+
+.section-galeria {
+  @include caja-seccion;
+
+  @include tablet {
+    padding: 24px;
+    gap: 24px;
+  }
+
+  @include desktop {
+    padding: 32px;
+  }
+}

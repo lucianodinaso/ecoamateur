@@ -1,0 +1,35 @@
+@use "../utilities/variables" as *;
+@use "../utilities/mixins" as *;
+
+.nav-lista {
+  gap: 8px;
+}
+
+.encabezado-sitio {
+  .nav-link {
+    color: $color-texto-claro;
+    font-size: 0.95rem;
+    font-weight: 600;
+    padding: 8px 12px;
+    border-radius: $radio-chico;
+    transition: background-color $transicion-base, color $transicion-base, transform $transicion-rapida;
+
+    &:hover {
+      background-color: $color-secundario;
+      color: $color-superficie;
+    }
+
+    &:focus {
+      @include focus-accesible($color-acento);
+      color: $color-superficie;
+    }
+
+    &:active {
+      transform: scale(0.96);
+    }
+
+    &.active {
+      color: $color-acento;
+    }
+  }
+}
