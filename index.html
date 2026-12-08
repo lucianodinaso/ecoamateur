@@ -10,27 +10,59 @@
       href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=Merriweather:wght@700;900&display=swap"
       rel="stylesheet"
     />
+    <!-- Bootstrap CSS vía CDN -->
+    <link
+      href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css"
+      rel="stylesheet"
+    />
+    <!-- Hoja de estilos propia (siempre después de Bootstrap) -->
     <link rel="stylesheet" href="styles/styles.css" />
   </head>
   <body>
-    <!-- Encabezado de navegación -->
-    <header class="encabezado-sitio">
-      <p class="nombre-web"><strong>EcoAmateur</strong></p>
-      <nav class="nav-principal">
-        <ul class="nav-lista">
-          <li><a class="nav-link" href="index.html">Inicio</a></li>
-          <li><a class="nav-link" href="pages/mercados.html">Mercados</a></li>
-          <li><a class="nav-link" href="pages/macro.html">Macroeconomía</a></li>
-          <li><a class="nav-link" href="pages/proyecciones.html">Proyecciones</a></li>
-          <li><a class="nav-link" href="pages/noticias.html">Noticias</a></li>
-        </ul>
+    <!-- Navbar responsiva de Bootstrap -->
+    <header>
+      <nav class="navbar navbar-expand-lg encabezado-sitio" data-bs-theme="dark">
+        <div class="container-fluid">
+          <a class="navbar-brand nombre-web" href="index.html">EcoAmateur</a>
+          <button
+            class="navbar-toggler"
+            type="button"
+            data-bs-toggle="collapse"
+            data-bs-target="#menuPrincipal"
+            aria-controls="menuPrincipal"
+            aria-expanded="false"
+            aria-label="Abrir menú de navegación"
+          >
+            <span class="navbar-toggler-icon"></span>
+          </button>
+
+          <div class="collapse navbar-collapse" id="menuPrincipal">
+            <ul class="navbar-nav ms-auto mb-2 mb-lg-0 nav-lista">
+              <li class="nav-item">
+                <a class="nav-link active" aria-current="page" href="index.html">Inicio</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/mercados.html">Mercados</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/macro.html">Macroeconomía</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/proyecciones.html">Proyecciones</a>
+              </li>
+              <li class="nav-item">
+                <a class="nav-link" href="pages/noticias.html">Noticias</a>
+              </li>
+            </ul>
+          </div>
+        </div>
       </nav>
     </header>
 
-    <!-- Cuerpo principal de la web -->
+    <!-- Cuerpo principal de la web (mantiene CSS Grid) -->
     <main class="contenedor-principal">
       <section class="section-principal">
-        <div class="bloque-presentacion">
+        <div class="bloque-presentacion area-presentacion">
           <h1 class="titulo-principal">Bienvenido a la economía con filtro crítico</h1>
           <p class="parrafo-general">
             <strong>EcoAmateur</strong> nace de la necesidad de cruzar la frontera
@@ -40,7 +72,7 @@
           </p>
         </div>
 
-        <figure class="figure-principal">
+        <figure class="figure-principal area-grafico">
           <img
             class="img-principal"
             src="img/evolucion_pbi.jpg"
@@ -52,8 +84,8 @@
         </figure>
       </section>
 
-      <section class="section-contenido">
-        <article class="articulo-general">
+      <section class="section-contenido grilla-inicio">
+        <article class="articulo-general area-dato">
           <h2 class="titulo-secundario">El dato del día: Balance del BCRA</h2>
           <p class="parrafo-general">
             Las reservas brutas del BCRA superaron los USD 48.000 millones tras
@@ -67,7 +99,7 @@
           </ul>
         </article>
 
-        <article class="articulo-general">
+        <article class="articulo-general area-tendencias">
           <h2 class="titulo-secundario">Tendencias de Mercado</h2>
           <p class="parrafo-general">
             El mercado financiero argentino inició octubre con un aumento del
@@ -76,6 +108,111 @@
             últimas ruedas reportadas por Ámbito Financiero.
           </p>
         </article>
+      </section>
+
+      <!-- Sección Galería con Carousel de Bootstrap -->
+      <section class="section-galeria">
+        <h2 class="titulo-secundario">Galería de Indicadores</h2>
+        <p class="parrafo-general">
+          Recorré los principales ejes visuales que monitoreamos en el portal.
+        </p>
+
+        <div id="carouselIndicadores" class="carousel slide galeria-carousel" data-bs-ride="carousel">
+          <div class="carousel-indicators">
+            <button
+              type="button"
+              data-bs-target="#carouselIndicadores"
+              data-bs-slide-to="0"
+              class="active"
+              aria-current="true"
+              aria-label="Coyuntura Argentina"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselIndicadores"
+              data-bs-slide-to="1"
+              aria-label="Mercados Financieros"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselIndicadores"
+              data-bs-slide-to="2"
+              aria-label="Macroeconomía"
+            ></button>
+            <button
+              type="button"
+              data-bs-target="#carouselIndicadores"
+              data-bs-slide-to="3"
+              aria-label="Evolución del PBI"
+            ></button>
+          </div>
+
+          <div class="carousel-inner">
+            <div class="carousel-item active">
+              <img
+                src="img/economia_argentina.jpg"
+                class="d-block w-100 img-carousel"
+                alt="Tendencias económicas de Argentina"
+              />
+              <div class="carousel-caption d-none d-md-block caption-propio">
+                <h5>Actualidad Económica</h5>
+                <p>Contraste diario entre noticias y datos oficiales.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="img/mercados_financieros.jpg"
+                class="d-block w-100 img-carousel"
+                alt="Gráficos de mercados financieros"
+              />
+              <div class="carousel-caption d-none d-md-block caption-propio">
+                <h5>Mercados Financieros</h5>
+                <p>Seguimiento de brecha cambiaria, bonos soberanos y Merval.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="img/macroeconomia.jpg"
+                class="d-block w-100 img-carousel"
+                alt="Ilustración de indicadores macroeconómicos"
+              />
+              <div class="carousel-caption d-none d-md-block caption-propio">
+                <h5>Macroeconomía</h5>
+                <p>Actividad económica, inflación núcleo y resultado fiscal.</p>
+              </div>
+            </div>
+            <div class="carousel-item">
+              <img
+                src="img/evolucion_pbi.jpg"
+                class="d-block w-100 img-carousel"
+                alt="Evolución del PBI argentino 2003-2025"
+              />
+              <div class="carousel-caption d-none d-md-block caption-propio">
+                <h5>Evolución del PBI</h5>
+                <p>Serie histórica de variación porcentual por período presidencial.</p>
+              </div>
+            </div>
+          </div>
+
+          <button
+            class="carousel-control-prev"
+            type="button"
+            data-bs-target="#carouselIndicadores"
+            data-bs-slide="prev"
+          >
+            <span class="carousel-control-prev-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Anterior</span>
+          </button>
+          <button
+            class="carousel-control-next"
+            type="button"
+            data-bs-target="#carouselIndicadores"
+            data-bs-slide="next"
+          >
+            <span class="carousel-control-next-icon" aria-hidden="true"></span>
+            <span class="visually-hidden">Siguiente</span>
+          </button>
+        </div>
       </section>
     </main>
 
@@ -107,5 +244,8 @@
         </li>
       </ul>
     </footer>
+
+    <!-- Bootstrap JS Bundle vía CDN -->
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js"></script>
   </body>
 </html>
