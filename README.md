@@ -1,19 +1,18 @@
-# EcoAmateur — La economía en bruto
+# EcoAmateur — Indicadores Económicos de Argentina
 
-Portal de análisis económico y financiero enfocado en cruzar titulares mediáticos con datos reales, modelos estadísticos y fuentes oficiales.
-
-## Sitio publicado en GitHub Pages
-🔗 **[Ver sitio en vivo](https://lucianodinaso.github.io/ecoamateur/)**
+Sitio web informativo dedicado al seguimiento de indicadores macroeconómicos, cotizaciones financieras (Dólar MEP, CCL, Riesgo País) y proyecciones económicas de Argentina.
 
 ## Estructura del proyecto
-- `index.html`: Portada principal con indicador destacado del BCRA y galería interactiva (Carousel).
-- `pages/mercados.html`: Panel de cotizaciones cambiarias (MEP, CCL), riesgo país, renta fija y renta variable.
-- `pages/macro.html`: Seguimiento de actividad económica, inflación, cuentas públicas y sector externo.
-- `pages/proyecciones.html`: Modelos econométricos propios y contraste con el consenso de mercado (REM).
-- `pages/noticias.html`: Actualidad económica local e internacional con modal de fuentes y metodología.
 
-## Tecnologías utilizadas
-- **HTML5:** Estructura semántica con jerarquía limpia y rutas relativas.
-- **CSS3:** Estrategia Mobile-First, Flexbox, CSS Grid con `grid-template-areas` y estados interactivos (`:hover`, `:focus`, `:active` con `transition`).
-- **Bootstrap 5.3:** Navbar responsiva con menú hamburguesa, Carousel, Cards y Modal personalizados.
-- **Git & GitHub Pages:** Flujo de trabajo con ramas (`feature/`) y despliegue continuo desde `main`.
+- `index.html`: Página principal con barra de navegación responsiva y galería en carrusel de Bootstrap.
+- `pages/mercados.html`: Cotizaciones financieras con tarjetas (Cards) y preguntas frecuentes (Accordion) de Bootstrap.
+- `pages/macro.html`: Indicadores de inflación, actividad y resultado fiscal.
+- `pages/proyecciones.html`: Expectativas de mercado (REM).
+- `pages/noticias.html`: Resumen de coyuntura económica.
+- `styles/styles.css`: Estilos personalizados, layout con CSS Grid/Flexbox y estados interactivos (`:hover`, `:focus`, `:active`).
+
+## Cómo visualizar el proyecto
+
+1. Clonar el repositorio:
+   ```bash
+   git clone [https://github.com/lucianodinaso/ecoamateur.git](https://github.com/lucianodinaso/ecoamateur.git)
